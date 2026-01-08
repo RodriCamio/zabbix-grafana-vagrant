@@ -1,0 +1,6 @@
+.vagrant/
+*.log
+*.tmp
+.env
+backups/*.sql
+backups/*.db
